@@ -110,7 +110,7 @@
                     "open_issues": 360,
                     "owner": "google-deepmind",
                     "repo": "deepmind-research",
-                    "stars": 15313,
+                    "stars": 15316,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T20:10:49.103Z"
@@ -601,10 +601,10 @@
                     "language": "Jupyter Notebook",
                     "license": "Apache-2.0",
                     "last_commit": "2026-11-27T16:02:30Z",
-                    "open_issues": 2024,
+                    "open_issues": 2025,
                     "owner": "google-research",
                     "repo": "google-research",
-                    "stars": 39575,
+                    "stars": 39591,
                     "topics": [
                       "ai",
                       "machine-learning",
@@ -860,7 +860,7 @@
                     "open_issues": 75,
                     "owner": "openai",
                     "repo": "DALL-E",
-                    "stars": 10799,
+                    "stars": 10800,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T20:10:49.103Z"
@@ -1434,10 +1434,10 @@
                     "language": "Jupyter Notebook",
                     "license": "Apache-2.0",
                     "last_commit": "2026-11-27T16:02:30Z",
-                    "open_issues": 2024,
+                    "open_issues": 2025,
                     "owner": "google-research",
                     "repo": "google-research",
-                    "stars": 39575,
+                    "stars": 39591,
                     "topics": [
                       "ai",
                       "machine-learning",
@@ -2686,7 +2686,7 @@
                     "open_issues": 44,
                     "owner": "TimoBolkart",
                     "repo": "voca",
-                    "stars": 1269,
+                    "stars": 1268,
                     "topics": [
                       "3d-face",
                       "3d-models",
@@ -2933,7 +2933,7 @@
                     "open_issues": 1271,
                     "owner": "tensorflow",
                     "repo": "models",
-                    "stars": 77634,
+                    "stars": 77632,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T20:10:49.103Z"
@@ -3098,7 +3098,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T16:48:54.734Z",
+    "last_updated": "2026-11-29T16:54:24.668Z",
     "original_repository_info": {
       "archived": false,
       "description": "Reading list for research topics in multimodal machine learning",
@@ -3110,7 +3110,7 @@
       "open_issues": 15,
       "owner": "pliang279",
       "repo": "awesome-multimodal-ml",
-      "stars": 6961,
+      "stars": 6960,
       "topics": [
         "computer-vision",
         "deep-learning",
